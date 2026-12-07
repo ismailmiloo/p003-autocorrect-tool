@@ -1,0 +1,49 @@
+{
+  "project_id": "P003",
+  "origin": "Agent Learning Lab/text-foundations",
+  "original_acceptance_ids": [
+    "text-js"
+  ],
+  "production_behavior": "UNCHANGED",
+  "source_files": [
+    {
+      "packaged_path": "cli.cjs",
+      "origin_relative_path": "text-foundations/cli.cjs",
+      "sha256": "18e7ea60d268f6e951fe7e50c244a55275e44fdd30c04ddee6b3a1ac5f89f219"
+    },
+    {
+      "packaged_path": "text.js",
+      "origin_relative_path": "text-foundations/text.js",
+      "sha256": "e7729b7f079b39d81e9cf37ae0f027450364ef109da65180106aa3dbefe3d274"
+    },
+    {
+      "packaged_path": "test_text.cjs",
+      "origin_relative_path": "text-foundations/test_text.cjs",
+      "sha256": "bdb0ce59f5c6140fa9b65caf8816da57803d720fe0b6fb0d5e8a792caa63ca1e"
+    },
+    {
+      "packaged_path": "LICENSE",
+      "origin_relative_path": "text-foundations/LICENSE",
+      "sha256": "5ccc3178b162e593f4727d59b84025d37dd4a42d0b31e3b69a7bbeba2e1d6013"
+    },
+    {
+      "packaged_path": "fixtures/garden.txt",
+      "origin_relative_path": "text-foundations/fixtures/garden.txt",
+      "sha256": "686a51a97a4a70afffe88f3639b85bdb0e1f3d0eba13e9b9b18f20dbfbff5142"
+    }
+  ],
+  "fixture_policy": "Reviewed synthetic code-linked cases only; no personal/private/model/media/receipt payloads",
+  "rights": "HOLD_NO_NEW_LICENSE_ASSIGNMENT",
+  "allowlist": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "cli.cjs",
+    "fixtures/garden.txt",
+    "package.json",
+    "test_portable.cjs",
+    "test_text.cjs",
+    "text.js",
+    "SOURCE-PROVENANCE.json"
+  ]
+}

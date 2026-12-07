@@ -1,0 +1,14 @@
+{
+  "name": "p003-autocorrect-tool",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dictionary autocorrection using one-edit Levenshtein candidates and illustrative pedagogical counts, not measured language frequencies. Preserves known tokens, proper case and protected identifiers; tied candidates and unknown tokens can remain unchanged. Not neural or general spelling correction.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test_text.cjs test_portable.cjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
